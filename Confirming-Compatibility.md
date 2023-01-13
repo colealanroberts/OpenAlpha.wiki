@@ -11,7 +11,7 @@ Confirming your Sony A-(X) series camera is compatible with OpenAlpha
 
 ### Confirmation
 
-If successful, the sample application will display three images for each `Asset` size (`thumbnail`, `small`, and `large`).
+If compatible, the sample application will display three images for each `Asset` size (`thumbnail`, `small`, and `large`).
 
 <img width="233" alt="Screenshot 2023-01-13 at 3 01 37 AM" src="https://user-images.githubusercontent.com/53830238/212280290-625b1fbd-2d4b-4838-ab99-e5a394223716.png">
 
