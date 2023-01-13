@@ -1,6 +1,6 @@
 # Overview
 
-Confirming your Sony A(X) series camera is compatible with OpenAlpha
+Confirming your Sony A-(X) series camera is compatible with OpenAlpha
 
 ### How-to
 
