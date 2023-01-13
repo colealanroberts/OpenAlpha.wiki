@@ -1,0 +1,16 @@
+# Overview
+
+Confirming your Sony A(X) series camera is compatible with OpenAlpha
+
+### How-to
+
+1. Download the attached Xcode project
+2. Run on a physical device and join the Wi-Fi network created by your camera
+3. Confirm compatibility
+
+### Confirmation
+
+If successful, the sample application will display three images for each `Asset` size (`thumbnail`, `small`, and `large`).
+
+<img width="233" alt="Screenshot 2023-01-13 at 3 01 37 AM" src="https://user-images.githubusercontent.com/53830238/212280290-625b1fbd-2d4b-4838-ab99-e5a394223716.png">
+
